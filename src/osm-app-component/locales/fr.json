@@ -1,89 +1,184 @@
 {
-  "code": "fr",
-  "info": {
-    "osmTags": "Documentation",
-    "query": "Recherche",
-    "overpassTurbo": "overpass-turbo",
-    "externalResources": "Autres"
-  },
-  "search": {
-    "placeholder": "Rechercher un lieu"
-  },
-  "menu": {
-    "edit": "Modifier la carte",
-    "note": "Ajouter une note pour les contributeurs",
-    "share": "Partager le lieu",
-    "theme": "Modifier le thème",
-    "about": "À propos de ce site",
-    "donate": "Me soutenir"
-  },
-  "minZoomMessageNoLayer": "Aucun calque assigné",
-  "minZoomMessage": "Effectuez un zoom avant pour afficher les éléments de la carte",
-  "emptyIndicator": "Aucun élément de carte trouvé dans cette zone",
-  "linkCopied": "Lien copié dans le presse papiers",
-
-  "floor": "({{level}}E)",
-  "basement": "(-{{level}}E)",
-  "route": "Route",
-  "share": "Partager",
-  "edit": "Modifier",
-  "documentation": "Documentation",
-
-  "thatDependsOn": "Cela dépend",
-  "conditionalFee": "Gratuit à certaines périodes.",
-
-  "maybeOpens": "Ouvre peut-être",
-  "open": "Ouvert",
-  "closed": "Fermé",
-  "maybeOpen": "Peut-être ouvert",
-  "maybeCloses": "Ferme peut-être",
-  "opens": "Ouvre",
-  "closes": "Ferme",
-
-  "groundFloor": "(RDC)",
-  "man_made": {
-    "windmill": "Éolienne",
-    "tower": "Tour",
-    "water_well": "Puits",
-    "watermill": "Moulin à eau",
-    "mineshaft": "Puits de mine",
-    "drinking_fountain": "Fontaine à eau",
-    "beehive": "Ruche",
-    "insect_hotel": "Hôtel à insectes"
-  },
-  "piste:difficulty": {
-    "novice": "Novice",
-    "easy": "Facile",
-    "intermediate": "Intermédiaire",
-    "advanced": "Avancé",
-    "expert": "Expert",
-    "freeride": "Libre",
-    "extreme": "Extrême"
-  },
-  "leisure": {
-    "wildlife_hide": "Point d'observation de la nature",
-    "bird_hide": "Point d'observation des oiseaux"
-  },
-  "sport": {
-    "bowls": "Bols",
-    "boules": "Pétanque"
-  },
-  "boules": {
-    "petanque": "Pétanque",
-    "bocce": "Bocce",
-    "lyonnaise": "Jeu provençal",
-    "boule_de_fort": "Boule de fort",
-    "pétanque": "Pétanque"
-  },
-  "amenity": {
-    "hunting_stand": "Stand de chasse",
-    "give_box": "Boîte à don"
-  },
-  "natural": {
-    "anthill": "Fourmilière",
-    "termite_mound": "Termitière"
-  },
-  "landuse": {
-    "apiary": "Ruche"
-  }
+    "code": "fr",
+    "info": {
+        "osmTags": "Documentation",
+        "query": "Recherche",
+        "overpassTurbo": "overpass-turbo",
+        "externalResources": "Autres",
+        "moreFilters": "Plus de filtres :"
+    },
+    "search": {
+        "placeholder": "Rechercher un lieu"
+    },
+    "menu": {
+        "edit": "Modifier la carte",
+        "note": "Ajouter une note pour les contributeurs",
+        "share": "Partager le lieu",
+        "theme": "Modifier le thème",
+        "about": "À propos de ce site",
+        "donate": "Me soutenir"
+    },
+    "minZoomMessageNoLayer": "Aucun calque assigné",
+    "minZoomMessage": "Effectuez un zoom avant pour afficher les éléments de la carte",
+    "emptyIndicator": "Aucun élément de carte trouvé dans cette zone",
+    "linkCopied": "Lien copié dans le presse papiers",
+    "floor": "({{level}}E)",
+    "basement": "(-{{level}}E)",
+    "route": "Route",
+    "share": "Partager",
+    "edit": "Modifier",
+    "documentation": "Documentation",
+    "thatDependsOn": "Cela dépend",
+    "conditionalFee": "Gratuit à certaines périodes.",
+    "maybeOpens": "Ouvre peut-être",
+    "open": "Ouvert",
+    "closed": "Fermé",
+    "maybeOpen": "Peut-être ouvert",
+    "maybeCloses": "Ferme peut-être",
+    "opens": "Ouvre",
+    "closes": "Ferme",
+    "groundFloor": "(RDC)",
+    "man_made": {
+        "windmill": "Éolienne",
+        "tower": "Tour",
+        "water_well": "Puits",
+        "watermill": "Moulin à eau",
+        "mineshaft": "Puits de mine",
+        "drinking_fountain": "Fontaine à eau",
+        "beehive": "Ruche",
+        "insect_hotel": "Hôtel à insectes"
+    },
+    "piste:difficulty": {
+        "novice": "Novice",
+        "easy": "Facile",
+        "intermediate": "Intermédiaire",
+        "advanced": "Avancé",
+        "expert": "Expert",
+        "freeride": "Libre",
+        "extreme": "Extrême"
+    },
+    "leisure": {
+        "wildlife_hide": "Point d'observation de la nature",
+        "bird_hide": "Point d'observation des oiseaux"
+    },
+    "sport": {
+        "bowls": "Bols",
+        "boules": "Pétanque"
+    },
+    "boules": {
+        "petanque": "Pétanque",
+        "bocce": "Bocce",
+        "lyonnaise": "Jeu provençal",
+        "boule_de_fort": "Boule de fort",
+        "pétanque": "Pétanque"
+    },
+    "amenity": {
+        "hunting_stand": "Stand de chasse",
+        "give_box": "Boîte à don"
+    },
+    "natural": {
+        "anthill": "Fourmilière",
+        "termite_mound": "Termitière"
+    },
+    "landuse": {
+        "apiary": "Ruche"
+    },
+    "fitness_station": {
+        "parallel_bars": "Barres parallèles",
+        "sign": "Panneau d'instructions sportives",
+        "stretch_bars": "Barres d'étirement"
+    },
+    "historic": {
+        "aqueduct": "Aqueduc",
+        "archaeological_site": "Site archéologique",
+        "battlefield": "Champ de bataille",
+        "building": "Bâtiment",
+        "castle": "Château",
+        "castle_wall": "Mur d'enceinte de château",
+        "church": "Église",
+        "city_gate": "Portes de la ville",
+        "citywalls": "Enceinte de la ville",
+        "farm": "Ferme",
+        "fort": "Fort",
+        "gallows": "Potence",
+        "highwater_mark": "Niveau maximal de l'eau",
+        "locomotive": "Locomotive",
+        "manor": "Manoir",
+        "memorial": "Mémorial",
+        "mine": "Mine",
+        "mine_shaft": "Puits de mine",
+        "monastery": "Monastère",
+        "monument": "Monument",
+        "optical_telegraph": "Sémaphore",
+        "pillory": "Pilori",
+        "railway_car": "Wagon de train",
+        "ruins": "Ruines",
+        "rune_stone": "Pierre runique",
+        "ship": "Navire",
+        "tomb": "Tombeau",
+        "tower": "Tour",
+        "tree_shrine": "Arbre saint",
+        "wayside_cross": "Croix en bord de route",
+        "wayside_shrine": "Lieu saint en bord de route",
+        "wreck": "Épave"
+    },
+    "site_type": {
+        "megalith": "Mégalithe",
+        "tumulus": "Tumulus",
+        "fortification": "Fortifications",
+        "geoglyph": "Géoglyphe",
+        "city": "Vieille ville",
+        "roman_villa": "Villa romaine",
+        "domus": "Domus",
+        "roman_circus": "Cirque romain",
+        "necropolis": "Nécropole"
+    },
+    "castle_type": {
+        "defensive": "Château défensif",
+        "palace": "Palais",
+        "stately": "Maison seigneuriale",
+        "manor": "Manoir",
+        "fortress": "Forteresse",
+        "castrum": "Fort romain ",
+        "hillfort": "Colline fortifiée"
+    },
+    "garden:type": {
+        "botanical": "Jardin botanique",
+        "community": "Jardin communautaire",
+        "residential": "Jardin résidentiel",
+        "roof_garden": "Jardin sur le toit"
+    },
+    "garden:style": {
+        "english": "Jardin anglais",
+        "french": "Jardin à la française",
+        "chinese": "Jardin chinois",
+        "japanese": "Jardin japonais",
+        "zen": "Jardin zen",
+        "monastery": "Jardin monastique médiéval",
+        "rosarium": "Jardin de roses",
+        "kitchen": "Jardin potager",
+        "flower_garden": "Jardin floral"
+    },
+    "public_bookcase:type": {
+        "building": "Boîte à livres",
+        "glass_cabinet": "Boîte à livres",
+        "metal_cabinet": "Boîte à livres",
+        "movable_cabinet": "Boîte à livres",
+        "phone_box": "Boîte à livres",
+        "reading_box": "Boîte à livres",
+        "sculpture": "Boîte à livres",
+        "shelf": "Boîte à livres",
+        "shelter": "Boîte à livres",
+        "wooden_cabinet": "Boîte à livres"
+    },
+    "seasonal": {
+        "yes": "Saisonnier",
+        "no": "Pas saisonnier",
+        "spring": "Au printemps",
+        "summer": "En été",
+        "autumn": "À l'automne",
+        "winter": "En hiver",
+        "wet_season": "À la saison des pluies",
+        "dry_season": "À la saison sèche"
+    }
 }
