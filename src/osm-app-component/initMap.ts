@@ -16,7 +16,7 @@
 // along with osm-app-component.  If not, see <http://www.gnu.org/licenses/>.
 
 import * as L from "leaflet";
-import * as opening_hours from "opening_hours";
+import opening_hours from "opening_hours";
 import { Solver } from "./coloriz/Solver";
 import { Color, hexToRgb } from "./coloriz/Color";
 import { setQueryParams, getQueryParams } from "./utilities/url";
