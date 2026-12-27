@@ -594,6 +594,9 @@
             "name": "Park (s názvem)",
             "description": " "
         },
+        "picnic-shelter": {
+            "name": "Piknikový přístřešek"
+        },
         "picnic-site": {
             "name": "Místo na piknik",
             "description": " "

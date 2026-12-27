@@ -457,6 +457,9 @@
         "park-with-name": {
             "name": "Park (Mit Name)"
         },
+        "picnic-shelter": {
+            "name": "Picknickhütte"
+        },
         "picnic-site": {
             "name": "Picknickplatz"
         },

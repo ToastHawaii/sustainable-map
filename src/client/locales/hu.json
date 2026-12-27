@@ -380,6 +380,9 @@
         "park": {
             "name": "Park"
         },
+        "picnic-shelter": {
+            "name": "Fedett piknikezőhely"
+        },
         "picnic-site": {
             "name": "Piknikezőhely"
         },

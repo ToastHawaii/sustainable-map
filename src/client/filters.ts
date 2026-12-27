@@ -2023,16 +2023,21 @@ nw["board_type"="notice"]["access"]&part;`,
     query: `
   nwr["tourism"="picnic_site"]&part;
 
-  nw["leisure"="picnic_table"]&part;
-
+  nw["leisure"="picnic_table"]&part;`,
+    color: "#DEB887",
+    tags: ["tourism=picnic_site", "leisure=picnic_table"],
+    edit: ["tourism=picnic_site", "leisure=picnic_table"],
+  },
+  {
+    id: 132,
+    group: "trip",
+    value: "picnic-shelter",
+    icon: "/lib/maki-icons/shelter-15.svg",
+    query: `
   nw["shelter_type"="picnic_shelter"]&part;`,
     color: "#DEB887",
-    tags: [
-      "tourism=picnic_site",
-      "leisure=picnic_table",
-      "shelter_type=picnic_shelter",
-    ],
-    edit: ["tourism=picnic_site", "leisure=picnic_table", "amenity=shelter"],
+    tags: ["shelter_type=picnic_shelter"],
+    edit: ["amenity=shelter", "shelter_type=picnic_shelter"],
   },
   {
     id: 98,

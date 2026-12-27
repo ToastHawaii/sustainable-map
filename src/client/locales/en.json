@@ -423,6 +423,7 @@
     "nature-park": { "name": "Nature park", "description": "" },
     "park": { "name": "Park", "description": "" },
     "park-with-name": { "name": "Park (With name)", "description": "" },
+    "picnic-shelter": { "name": "Picnic shelter", "description": "" },
     "picnic-site": { "name": "Picnic site", "description": "" },
     "square": { "name": "Square", "description": "" },
     "square-with-name": { "name": "Square (With name)", "description": "" },
