@@ -634,6 +634,9 @@
             "name": "பூங்கா (பெயருடன்)",
             "description": "type.park-with-name.description"
         },
+        "picnic-shelter": {
+            "name": "சுற்றுலா நிழற்குடில்"
+        },
         "picnic-site": {
             "name": "சுற்றுலா தளம்",
             "description": "type.picnic-site.description"
